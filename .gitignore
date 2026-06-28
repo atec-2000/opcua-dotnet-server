@@ -1,0 +1,16 @@
+# .NET build output
+bin/
+obj/
+
+# Rider / VS
+.idea/
+.vs/
+*.user
+
+# OS
+.DS_Store
+
+# OPC UA PKI / certificates are created at runtime under %LocalApplicationData%,
+# but ignore any that land here just in case.
+pki/
+*.pfx
